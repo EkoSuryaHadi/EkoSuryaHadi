@@ -1,4 +1,5 @@
 ﻿import os
+import html
 
 OUTPUT_PATH = "assets/periodic-table.svg"
 
@@ -31,6 +32,9 @@ CAT_STYLE = {
     "epc":  ("#ffffff", "#94a3b8", "#334155"),
 }
 
+def esc(s: str) -> str:
+    return html.escape(s, quote=False)
+
 def render():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     cell_w, cell_h, gap = 110, 82, 8
@@ -43,13 +47,13 @@ def render():
         cells.append(f'''
   <g transform="translate({x}, {y})">
     <rect width="{cell_w}" height="{cell_h}" rx="5" fill="{bg}" stroke="{stroke}" stroke-width="1.3" />
-    <text x="8" y="15" font-size="8.5" font-weight="600" fill="#64748b">{num}</text>
-    <text x="8" y="46" font-size="24" font-weight="800" fill="{sym_color}" letter-spacing="-0.5">{sym}</text>
-    <text x="8" y="62" font-size="9.5" font-weight="700" fill="#0f172a">{title}</text>
-    <text x="8" y="74" font-size="8" font-weight="500" fill="#64748b">{sub}</text>
+    <text x="8" y="15" font-size="8.5" font-weight="600" fill="#64748b">{esc(num)}</text>
+    <text x="8" y="46" font-size="24" font-weight="800" fill="{sym_color}" letter-spacing="-0.5">{esc(sym)}</text>
+    <text x="8" y="62" font-size="9.5" font-weight="700" fill="#0f172a">{esc(title)}</text>
+    <text x="8" y="74" font-size="8" font-weight="500" fill="#64748b">{esc(sub)}</text>
   </g>''')
-
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 365" width="100%" height="365">
+    svg = f'''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 365" width="100%" height="365">
   <defs>
     <style>
       text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
@@ -58,7 +62,7 @@ def render():
   <rect width="1000" height="365" fill="#ffffff" rx="8" />
   <rect x="0.5" y="0.5" width="999" height="364" fill="none" stroke="#e2e8f0" rx="8" />
   <text x="32" y="34" font-size="18" font-weight="800" letter-spacing="0.6" fill="#0f172a">PERIODIC TABLE OF REPOSITORIES</text>
-  <text x="32" y="52" font-size="10.5" font-weight="500" fill="#64748b">Curated production systems across Oil & Gas ML, IIoT Lakehouse, EPC Controls & Micro-SaaS</text>
+  <text x="32" y="52" font-size="10.5" font-weight="500" fill="#64748b">{esc("Curated production systems across Oil & Gas ML, IIoT Lakehouse, EPC Controls & Micro-SaaS")}</text>
   <g transform="translate(640, 26)">
     <rect x="0" y="0" width="10" height="10" rx="2" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2" />
     <text x="15" y="9" font-size="9.5" font-weight="600" fill="#334155">AI / Agents</text>
@@ -72,7 +76,6 @@ def render():
   <line x1="32" y1="62" x2="968" y2="62" stroke="#e2e8f0" stroke-width="1" />
   {"".join(cells)}
 </svg>'''
-
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"Generated {OUTPUT_PATH}")

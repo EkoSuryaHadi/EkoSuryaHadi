@@ -1,4 +1,5 @@
 ﻿import os
+import html
 
 OUTPUT_PATH = "assets/impact.svg"
 
@@ -32,6 +33,9 @@ FLOWS_M_R = [
     (2, 3, "#64748b", 0.24),
 ]
 
+def esc(s: str) -> str:
+    return html.escape(s, quote=False)
+
 def bezier(x1, y1, x2, y2, color, opacity, stroke_w=22):
     cx = (x1 + x2) / 2
     return (
@@ -49,23 +53,23 @@ def render():
     for title, sub, y, h, col in LEFT:
         parts.append(
             f'<rect x="217" y="{y}" width="8" height="{h}" rx="2" fill="{col}" />'
-            f'<text x="206" y="{y + h/2 - 2}" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a">{title}</text>'
-            f'<text x="206" y="{y + h/2 + 12}" text-anchor="end" font-size="9" fill="#64748b">{sub}</text>'
+            f'<text x="206" y="{y + h/2 - 2}" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a">{esc(title)}</text>'
+            f'<text x="206" y="{y + h/2 + 12}" text-anchor="end" font-size="9" fill="#64748b">{esc(sub)}</text>'
         )
     for title, sub, y, h, col in MID:
         parts.append(
             f'<rect x="415" y="{y}" width="170" height="{h}" rx="6" fill="#ffffff" stroke="{col}" stroke-width="1.5" />'
-            f'<text x="500" y="{y + h/2 - 2}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">{title}</text>'
-            f'<text x="500" y="{y + h/2 + 13}" text-anchor="middle" font-size="9" fill="#64748b">{sub}</text>'
+            f'<text x="500" y="{y + h/2 - 2}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">{esc(title)}</text>'
+            f'<text x="500" y="{y + h/2 + 13}" text-anchor="middle" font-size="9" fill="#64748b">{esc(sub)}</text>'
         )
     for title, sub, y, h, col in RIGHT:
         parts.append(
             f'<rect x="775" y="{y}" width="8" height="{h}" rx="2" fill="{col}" />'
-            f'<text x="794" y="{y + h/2 - 2}" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">{title}</text>'
-            f'<text x="794" y="{y + h/2 + 12}" text-anchor="start" font-size="9" fill="#64748b">{sub}</text>'
+            f'<text x="794" y="{y + h/2 - 2}" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">{esc(title)}</text>'
+            f'<text x="794" y="{y + h/2 + 12}" text-anchor="start" font-size="9" fill="#64748b">{esc(sub)}</text>'
         )
-
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 355" width="100%" height="355">
+    svg = f'''<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 355" width="100%" height="355">
   <defs>
     <style>
       text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }}
@@ -74,11 +78,10 @@ def render():
   <rect width="1000" height="355" fill="#ffffff" rx="8" />
   <rect x="0.5" y="0.5" width="999" height="354" fill="none" stroke="#e2e8f0" rx="8" />
   <text x="32" y="34" font-size="18" font-weight="800" letter-spacing="0.6" fill="#0f172a">IMPACT LEDGER</text>
-  <text x="968" y="32" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">DOMAIN → ENGINE → OUTCOME</text>
+  <text x="968" y="32" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">DOMAIN -> ENGINE -> OUTCOME</text>
   <line x1="32" y1="48" x2="968" y2="48" stroke="#e2e8f0" stroke-width="1" />
   {"".join(parts)}
 </svg>'''
-
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"Generated {OUTPUT_PATH}")
