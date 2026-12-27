@@ -1,18 +1,13 @@
-﻿import os
-import html
+﻿import html
+import json
+import os
 
+STATS_PATH = "assets/github_stats.json"
 OUTPUT_PATH = "assets/hero.svg"
 
 NAME = "Eko Suryahadi"
 TAGLINE = "Deterministic-hybrid AI, Industrial IoT & Upstream Analytics"
 SUBLINE = "Senior Power BI Developer · EPC Project Controls · Balikpapan, Indonesia"
-
-METRICS = [
-    ("15+ yrs", "OIL & GAS / EPC"),
-    ("20+", "CORE SYSTEMS"),
-    ("4+", "LIVE SAAS & ETL"),
-    ("5-Layer", "ML & AI AGENTS"),
-]
 
 NODES = [
     {"label": "O&G", "color": "#0284c7"},
@@ -35,7 +30,25 @@ ARCS = [
 ]
 
 def esc(s: str) -> str:
-    return html.escape(s, quote=False)
+    return html.escape(str(s), quote=False)
+
+def load_metrics():
+    defaults = [
+        ("15+ yrs", "OIL & GAS / EPC"),
+        ("20+", "PUBLIC REPOS"),
+        ("0", "TOTAL STARS"),
+        ("0", "FOLLOWERS"),
+    ]
+    if not os.path.exists(STATS_PATH):
+        return defaults
+    with open(STATS_PATH, encoding="utf-8") as f:
+        data = json.load(f)
+    return [
+        ("15+ yrs", "OIL & GAS / EPC"),
+        (f"{data.get('public_repos', 0)}", "PUBLIC REPOS"),
+        (f"{data.get('total_stars', 0)}", "TOTAL STARS"),
+        (f"{data.get('followers', 0)}", "FOLLOWERS"),
+    ]
 
 def build_arc_svg(cx_start=650, y_base=115, spacing=52):
     elements = []
@@ -63,11 +76,12 @@ def build_arc_svg(cx_start=650, y_base=115, spacing=52):
 
 def render():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    metrics = load_metrics()
     arcs_svg = build_arc_svg()
     metric_blocks = [
         f'<text x="{40 + idx * 145}" y="205" font-size="22" font-weight="800" fill="#0f172a">{esc(val)}</text>'
         f'<text x="{40 + idx * 145}" y="222" font-size="9" font-weight="600" letter-spacing="0.8" fill="#64748b">{esc(label)}</text>'
-        for idx, (val, label) in enumerate(METRICS)
+        for idx, (val, label) in enumerate(metrics)
     ]
     svg = f'''<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="100%" height="260">

@@ -10,11 +10,19 @@
 </p>
 
 <p align="center">
+  <img src="./assets/chronicle.svg" width="100%" alt="Repository Chronicle" />
+</p>
+
+<p align="center">
   <img src="./assets/periodic-table.svg" width="100%" alt="Periodic Table of Repositories" />
 </p>
 
 <p align="center">
   <img src="./assets/impact.svg" width="100%" alt="Impact Ledger" />
+</p>
+
+<p align="center">
+  <img src="./assets/credentials.svg" width="100%" alt="Scale and Credentials" />
 </p>
 
 <p align="center">
