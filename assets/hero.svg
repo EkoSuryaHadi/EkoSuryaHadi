@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="100%" height="260">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1000" height="260" fill="#ffffff" rx="8" />
+  <rect x="0.5" y="0.5" width="999" height="259" fill="none" stroke="#e2e8f0" rx="8" />
+  <circle cx="44" cy="30" r="3.5" fill="#0284c7" />
+  <text x="54" y="33" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#64748b">
+    GITHUB.COM/EKOSURYAHADI · SYSTEMS & ANALYTICS DOSSIER
+  </text>
+  <text x="40" y="80" font-size="38" font-weight="800" letter-spacing="-0.8" fill="#0f172a">Eko Suryahadi</text>
+  <text x="40" y="106" font-size="14" font-weight="500" fill="#334155">Deterministic-hybrid AI, Industrial IoT & Upstream Analytics</text>
+  <text x="40" y="126" font-size="11.5" font-weight="400" fill="#64748b">Senior Power BI Developer · EPC Project Controls · Balikpapan, Indonesia</text>
+  <rect x="40" y="142" width="150" height="26" rx="4" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.2" />
+  <text x="115" y="159" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0369a1">ai.kurvaup.com</text>
+  <rect x="200" y="142" width="142" height="26" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="271" y="159" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">sebaraja.my.id</text>
+  <line x1="40" y1="180" x2="590" y2="180" stroke="#e2e8f0" stroke-width="1" />
+  <text x="40" y="205" font-size="22" font-weight="800" fill="#0f172a">15+ yrs</text><text x="40" y="222" font-size="9" font-weight="600" letter-spacing="0.8" fill="#64748b">OIL & GAS / EPC</text>
+  <text x="185" y="205" font-size="22" font-weight="800" fill="#0f172a">20+</text><text x="185" y="222" font-size="9" font-weight="600" letter-spacing="0.8" fill="#64748b">CORE SYSTEMS</text>
+  <text x="330" y="205" font-size="22" font-weight="800" fill="#0f172a">4+</text><text x="330" y="222" font-size="9" font-weight="600" letter-spacing="0.8" fill="#64748b">LIVE SAAS & ETL</text>
+  <text x="475" y="205" font-size="22" font-weight="800" fill="#0f172a">5-Layer</text><text x="475" y="222" font-size="9" font-weight="600" letter-spacing="0.8" fill="#64748b">ML & AI AGENTS</text>
+  <path d="M 650 115 A 52.0 47.8 0 0 1 754 115" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 650 115 A 104.0 95.7 0 0 1 858 115" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 702 115 A 26.0 23.9 0 0 1 754 115" fill="none" stroke="#64748b" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 702 115 A 104.0 95.7 0 0 1 910 115" fill="none" stroke="#0ea5e9" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 754 115 A 52.0 47.8 0 0 1 858 115" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 806 115 A 26.0 23.9 0 0 1 858 115" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 806 115 A 52.0 47.8 0 0 1 910 115" fill="none" stroke="#334155" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 858 115 A 26.0 23.9 0 0 1 910 115" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 910 115 A 26.0 23.9 0 0 1 962 115" fill="none" stroke="#0ea5e9" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 650 115 A 78.0 56.2 0 0 0 806 115" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 702 115 A 130.0 93.6 0 0 0 962 115" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 754 115 A 104.0 74.9 0 0 0 962 115" fill="none" stroke="#64748b" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 806 115 A 78.0 56.2 0 0 0 962 115" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-opacity="0.78" />
+  <path d="M 858 115 A 52.0 37.4 0 0 0 962 115" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-opacity="0.78" />
+  <circle cx="650" cy="115" r="16" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" /><text x="650" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">O&G</text>
+  <circle cx="702" cy="115" r="16" fill="#ffffff" stroke="#334155" stroke-width="1.8" /><text x="702" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">EPC</text>
+  <circle cx="754" cy="115" r="16" fill="#ffffff" stroke="#334155" stroke-width="1.8" /><text x="754" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">BI</text>
+  <circle cx="806" cy="115" r="16" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" /><text x="806" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">IIoT</text>
+  <circle cx="858" cy="115" r="16" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" /><text x="858" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">ML</text>
+  <circle cx="910" cy="115" r="16" fill="#ffffff" stroke="#0ea5e9" stroke-width="1.8" /><text x="910" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0ea5e9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">AI</text>
+  <circle cx="962" cy="115" r="16" fill="#ffffff" stroke="#334155" stroke-width="1.8" /><text x="962" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">SaaS</text>
+  <text x="806" y="232" text-anchor="middle" font-size="9" font-weight="600" letter-spacing="1" fill="#94a3b8">
+    CROSS-DOMAIN ARCHITECTURE
+  </text>
+</svg>

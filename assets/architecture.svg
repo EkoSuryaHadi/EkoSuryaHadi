@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="100%" height="220">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1000" height="220" fill="#ffffff" rx="8" />
+  <rect x="0.5" y="0.5" width="999" height="219" fill="none" stroke="#e2e8f0" rx="8" />
+  <text x="32" y="34" font-size="18" font-weight="800" letter-spacing="0.6" fill="#0f172a">PRODUCTION AGENTIC AI & DETERMINISTIC PIPELINE</text>
+  <text x="968" y="32" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">ZERO-HALLUCINATION CALCULATION BOUNDARY</text>
+  <line x1="32" y1="48" x2="968" y2="48" stroke="#e2e8f0" stroke-width="1" />
+  <line x1="95" y1="115" x2="905" y2="115" stroke="#cbd5e1" stroke-width="2" />
+  <g transform="translate(95, 115)">
+    <circle r="26" fill="#ffffff" stroke="#64748b" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#64748b">01</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Ingest</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">Modbus / SQL / Docs</text>
+  </g>
+  <g transform="translate(257, 115)">
+    <circle r="26" fill="#f0f9ff" stroke="#0284c7" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#0284c7">02</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Deterministic</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">DuckDB · Python Calc</text>
+  </g>
+  <g transform="translate(419, 115)">
+    <circle r="26" fill="#f0f9ff" stroke="#0284c7" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#0284c7">03</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">ML / GraphRAG</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">XGBoost · NetworkX</text>
+  </g>
+  <g transform="translate(581, 115)">
+    <circle r="26" fill="#ffffff" stroke="#334155" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#334155">04</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Reason</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">LLM Narrative Synth</text>
+  </g>
+  <g transform="translate(743, 115)">
+    <circle r="26" fill="#ffffff" stroke="#0d9488" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#0d9488">05</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">HITL Gate</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">Human Approval</text>
+  </g>
+  <g transform="translate(905, 115)">
+    <circle r="26" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+    <text y="5" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">06</text>
+    <text y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Deploy</text>
+    <text y="62" text-anchor="middle" font-size="9" fill="#64748b">Power BI · Next.js</text>
+  </g>
+  <path d="M 905 186 L 905 198 L 95 198 L 95 186" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4" />
+  <text x="500" y="210" text-anchor="middle" font-size="8.5" font-weight="600" letter-spacing="1" fill="#94a3b8">
+    CONTINUOUS TELEMETRY · AUDIT LOGGING · MODEL RETRAINING
+  </text>
+</svg>
