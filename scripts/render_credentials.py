@@ -1,4 +1,4 @@
-﻿import html
+import html
 import json
 import math
 import os
@@ -57,15 +57,18 @@ def arc_path(cx, cy, r, frac):
 def render():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     rings = load_rings()
-    cx, cy = 165, 178
+    cx, cy = 160, 156
     ring_svg = []
 
     for i, (label, frac, col) in enumerate(rings):
-        r = 84 - i * 16
+        r = 74 - i * 14
+        lx = 46 + (i % 2) * 124
+        ly = 272 + (i // 2) * 20
         ring_svg.append(
-            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#e2e8f0" stroke-width="9" />'
-            f'<path d="{arc_path(cx, cy, r, frac)}" fill="none" stroke="{col}" stroke-width="9" stroke-linecap="round" />'
-            f'<text x="34" y="{95 + i * 18}" font-size="9.5" font-weight="600" fill="{col}">{esc(label)}</text>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#e2e8f0" stroke-width="8" />'
+            f'<path d="{arc_path(cx, cy, r, frac)}" fill="none" stroke="{col}" stroke-width="8" stroke-linecap="round" />'
+            f'<circle cx="{lx}" cy="{ly - 3}" r="3.5" fill="{col}" />'
+            f'<text x="{lx + 9}" y="{ly}" font-size="9.5" font-weight="600" fill="{col}">{esc(label)}</text>'
         )
 
     cred_svg = []
@@ -95,8 +98,8 @@ def render():
   </defs>
   <rect width="1000" height="325" fill="#ffffff" rx="8" />
   <rect x="0.5" y="0.5" width="999" height="324" fill="none" stroke="#e2e8f0" rx="8" />
-  <text x="32" y="34" font-size="18" font-weight="800" letter-spacing="0.6" fill="#0f172a">SCALE & CREDENTIALS</text>
-  <text x="968" y="32" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">LANGUAGE DISTRIBUTION & CAPABILITIES</text>
+  <text x="32" y="34" font-size="18" font-weight="800" letter-spacing="0.6" fill="#0f172a">{esc("SCALE & CREDENTIALS")}</text>
+  <text x="968" y="32" text-anchor="end" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#64748b">{esc("LANGUAGE DISTRIBUTION & CAPABILITIES")}</text>
   <line x1="32" y1="48" x2="968" y2="48" stroke="#e2e8f0" stroke-width="1" />
   {"".join(ring_svg)}
   {"".join(cred_svg)}
@@ -108,3 +111,4 @@ def render():
 
 if __name__ == "__main__":
     render()
+

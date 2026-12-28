@@ -1,4 +1,4 @@
-﻿import html
+import html
 import json
 import os
 
@@ -103,3 +103,4 @@ def render():
 
 if __name__ == "__main__":
     render()
+
