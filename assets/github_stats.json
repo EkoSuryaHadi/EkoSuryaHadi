@@ -1,0 +1,77 @@
+{
+  "username": "EkoSuryaHadi",
+  "public_repos": 47,
+  "followers": 1,
+  "total_stars": 0,
+  "total_forks": 0,
+  "top_languages": [
+    {
+      "name": "Python",
+      "count": 19
+    },
+    {
+      "name": "TypeScript",
+      "count": 15
+    },
+    {
+      "name": "JavaScript",
+      "count": 6
+    },
+    {
+      "name": "HTML",
+      "count": 1
+    }
+  ],
+  "top_repos": [
+    {
+      "name": "EkoSuryaHadi",
+      "stars": 0,
+      "language": "Python"
+    },
+    {
+      "name": "nusagaung",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "ControlCheck_landingpage",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "boq",
+      "stars": 0,
+      "language": "Code"
+    },
+    {
+      "name": "sebaralat",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "bagialat",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "manpower-mobility-management",
+      "stars": 0,
+      "language": "Python"
+    },
+    {
+      "name": "eko-portfolio",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "xsos-fiber",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
+      "name": "proofwork",
+      "stars": 0,
+      "language": "Code"
+    }
+  ]
+}
