@@ -24,14 +24,14 @@
   ],
   "top_repos": [
     {
-      "name": "jejakEPC",
-      "stars": 0,
-      "language": "Code"
-    },
-    {
       "name": "EkoSuryaHadi",
       "stars": 0,
       "language": "Python"
+    },
+    {
+      "name": "jejakEPC",
+      "stars": 0,
+      "language": "Code"
     },
     {
       "name": "nusagaung",
