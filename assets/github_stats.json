@@ -24,6 +24,11 @@
   ],
   "top_repos": [
     {
+      "name": "sebaralat",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
       "name": "EkoSuryaHadi",
       "stars": 0,
       "language": "Python"
@@ -47,11 +52,6 @@
       "name": "boq",
       "stars": 0,
       "language": "Code"
-    },
-    {
-      "name": "sebaralat",
-      "stars": 0,
-      "language": "TypeScript"
     },
     {
       "name": "bagialat",
