@@ -24,7 +24,7 @@
   ],
   "top_repos": [
     {
-      "name": "sebaralat",
+      "name": "nusagaung",
       "stars": 0,
       "language": "TypeScript"
     },
@@ -34,14 +34,14 @@
       "language": "Python"
     },
     {
+      "name": "sebaralat",
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    {
       "name": "jejakEPC",
       "stars": 0,
       "language": "Code"
-    },
-    {
-      "name": "nusagaung",
-      "stars": 0,
-      "language": "TypeScript"
     },
     {
       "name": "ControlCheck_landingpage",
